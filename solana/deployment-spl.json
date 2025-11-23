@@ -1,0 +1,19 @@
+{
+  "network": "devnet",
+  "programId": "CehR3hndPUMTtLJe2hzQo9Hu538KTb2TdbjPugVP72Tr",
+  "mintAddress": "CFfZ1KGxiywpSzuU1VizsxVDh8Efrb2hTyVZZvFjgyXM",
+  "mintAuthority": "JCoP8cPACMY6aj4fYybZ6e6vLfHi2WSzsGaY98UMLskX",
+  "decimals": 9,
+  "deployer": "JCoP8cPACMY6aj4fYybZ6e6vLfHi2WSzsGaY98UMLskX",
+  "timestamp": "2025-10-30T07:50:00.000Z",
+  "transactionSignature": "5grzyvGxBDscrdUSEpF41xU1xKnGoVXGoGQTcXaRgZy7M1ELUZX2RE81UThi3obarrwRN7WGLkL7AzsMkwBbzaK4",
+  "metadata": {
+    "status": "pending_instruction_format",
+    "name": "Velirion",
+    "symbol": "VLR",
+    "uri": "https://raw.githubusercontent.com/velirion/metadata/main/token-metadata.json",
+    "note": "Metadata addition attempted multiple times but Metaplex instruction format needs further refinement. Token works perfectly without metadata for all functional purposes.",
+    "attempts": 4,
+    "lastAttempt": "2025-10-31T02:00:00.000Z"
+  }
+}

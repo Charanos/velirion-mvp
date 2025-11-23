@@ -1,0 +1,52 @@
+{
+  "name": "Velirion",
+  "symbol": "VLR",
+  "description": "Velirion is a deflationary cryptocurrency with an automatic 0.5% burn mechanism on every transfer. Built on Solana for fast, low-cost transactions, Velirion powers a comprehensive DeFi ecosystem including staking, governance, and NFT rewards.",
+  "image": "https://raw.githubusercontent.com/velirion/assets/main/vlr-logo.png",
+  "external_url": "https://velirion.io",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Deflationary Token"
+    },
+    {
+      "trait_type": "Burn Rate",
+      "value": "0.5%"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Decimals",
+      "value": "9"
+    },
+    {
+      "trait_type": "Supply Type",
+      "value": "Deflationary"
+    }
+  ],
+  "properties": {
+    "category": "token",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/velirion/assets/main/vlr-logo.png",
+        "type": "image/png"
+      }
+    ],
+    "creators": [
+      {
+        "address": "JCoP8cPACMY6aj4fYybZ6e6vLfHi2WSzsGaY98UMLskX",
+        "share": 100
+      }
+    ]
+  },
+  "collection": {
+    "name": "Velirion Ecosystem",
+    "family": "Velirion"
+  }
+}
