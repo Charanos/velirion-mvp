@@ -14,7 +14,7 @@ export function ReferralSection() {
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Your Network Is <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-surge to-velirion-dawn">
               Your Net Worth.
@@ -40,7 +40,7 @@ export function ReferralSection() {
                 <div className="flex flex-col items-center">
                   <div className="w-20 h-20 rounded-full bg-gradient-to-br from-velirion-surge to-velirion-dawn p-1 shadow-xl shadow-velirion-surge/30">
                     <div className="w-full h-full rounded-full bg-velirion-void flex items-center justify-center border-4 border-white/10">
-                      <span className="font-bold text-white">You</span>
+                      <span className="font-semibold text-white">You</span>
                     </div>
                   </div>
                 </div>
@@ -58,7 +58,7 @@ export function ReferralSection() {
                     className="flex flex-col items-center"
                   >
                     <div className="w-16 h-16 rounded-full bg-velirion-surge/20 border-2 border-velirion-surge/50 flex items-center justify-center backdrop-blur-sm mb-2">
-                      <span className="font-bold text-velirion-surge">5%</span>
+                      <span className="font-semibold text-velirion-surge">5%</span>
                     </div>
                     <span className="text-xs text-white/60">Tier 1</span>
                   </motion.div>
@@ -77,7 +77,7 @@ export function ReferralSection() {
                     className="flex flex-col items-center"
                   >
                     <div className="w-12 h-12 rounded-full bg-velirion-growth/20 border-2 border-velirion-growth/50 flex items-center justify-center backdrop-blur-sm mb-2">
-                      <span className="font-bold text-xs text-velirion-growth">2%</span>
+                      <span className="font-semibold text-xs text-velirion-growth">2%</span>
                     </div>
                   </motion.div>
                 ))}
@@ -104,7 +104,7 @@ export function ReferralSection() {
                   <Users className="w-6 h-6 text-velirion-surge" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white mb-2">3-Tier Commission Structure</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">3-Tier Commission Structure</h3>
                   <p className="text-white/70 text-sm leading-relaxed">
                     Earn 5% from direct referrals, 2% from their referrals, and 1% from the third tier. 
                     Your earning potential grows exponentially with your network.
@@ -117,7 +117,7 @@ export function ReferralSection() {
                   <Zap className="w-6 h-6 text-velirion-growth" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white mb-2">Staking APR Boost</h3>
+                  <h3 className="text-xl font-semibold text-white mb-2">Staking APR Boost</h3>
                   <p className="text-white/70 text-sm leading-relaxed">
                     Get +10% APR bonus on your own stakes for every active referral. 
                     3 referrals = 50% effective APR on Elite tier.
@@ -127,7 +127,7 @@ export function ReferralSection() {
             </div>
 
             <div className="p-8 rounded-3xl bg-gradient-to-br from-velirion-surge/10 to-velirion-dawn/10 border border-white/10">
-              <h4 className="font-bold text-white mb-6 flex items-center">
+              <h4 className="font-semibold text-white mb-6 flex items-center">
                 <Share2 className="w-5 h-5 mr-2 text-velirion-surge" />
                 Start Earning Today
               </h4>
@@ -136,7 +136,7 @@ export function ReferralSection() {
                 <div className="flex-grow p-4 rounded-xl bg-black/20 border border-white/10 font-mono text-sm text-white/60 truncate">
                   velirion.com/join?ref=your_wallet
                 </div>
-                <Button className="bg-velirion-surge hover:bg-velirion-surge/90 text-velirion-void font-bold">
+                <Button className="bg-velirion-surge hover:bg-velirion-surge/90 text-velirion-void font-semibold">
                   Copy
                 </Button>
               </div>

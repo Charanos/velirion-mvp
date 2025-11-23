@@ -9,7 +9,7 @@ export function SecuritySection() {
     <section id="security" className="py-32 bg-velirion-void relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Audited. Verified. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-surge to-velirion-growth">
               Multisig-Secured.
@@ -33,20 +33,20 @@ export function SecuritySection() {
               <Shield className="w-8 h-8 text-velirion-surge" />
             </div>
             
-            <h3 className="text-2xl font-bold text-white mb-2">Smart Contract Audit</h3>
+            <h3 className="text-2xl font-semibold text-white mb-2">Smart Contract Audit</h3>
             <div className="flex items-center gap-2 mb-6">
-              <span className="text-4xl font-bold text-velirion-surge">94</span>
+              <span className="text-4xl font-semibold text-velirion-surge">94</span>
               <span className="text-white/40 text-sm font-medium mt-2">/ 100 Score</span>
             </div>
 
             <div className="space-y-4 mb-8">
               <div className="flex items-center justify-between text-sm">
                 <span className="text-white/60">Critical Issues</span>
-                <span className="text-velirion-growth font-bold">0 Found</span>
+                <span className="text-velirion-growth font-semibold">0 Found</span>
               </div>
               <div className="flex items-center justify-between text-sm">
                 <span className="text-white/60">High-Risk Issues</span>
-                <span className="text-velirion-growth font-bold">0 Found</span>
+                <span className="text-velirion-growth font-semibold">0 Found</span>
               </div>
               <div className="w-full h-1 bg-white/10 rounded-full overflow-hidden">
                 <div className="w-[94%] h-full bg-velirion-surge" />
@@ -71,7 +71,7 @@ export function SecuritySection() {
               <FileCode className="w-8 h-8 text-white" />
             </div>
             
-            <h3 className="text-2xl font-bold text-white mb-2">100% Open Source</h3>
+            <h3 className="text-2xl font-semibold text-white mb-2">100% Open Source</h3>
             <p className="text-white/60 mb-6">
               Every line of code is public. Verified on Etherscan and available on GitHub.
             </p>
@@ -84,7 +84,7 @@ export function SecuritySection() {
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-between p-3 rounded-xl bg-white/5">
                   <span className="text-sm text-white/80">{item.label}</span>
-                  <div className="flex items-center gap-1 text-xs text-velirion-growth font-bold uppercase">
+                  <div className="flex items-center gap-1 text-xs text-velirion-growth font-semibold uppercase">
                     <CheckCircle2 className="w-3 h-3" /> {item.status}
                   </div>
                 </div>
@@ -108,9 +108,9 @@ export function SecuritySection() {
               <Lock className="w-8 h-8 text-velirion-growth" />
             </div>
             
-            <h3 className="text-2xl font-bold text-white mb-2">Multisig Treasury</h3>
+            <h3 className="text-2xl font-semibold text-white mb-2">Multisig Treasury</h3>
             <div className="flex items-center gap-2 mb-6">
-              <span className="text-4xl font-bold text-velirion-growth">5/7</span>
+              <span className="text-4xl font-semibold text-velirion-growth">5/7</span>
               <span className="text-white/40 text-sm font-medium mt-2">Signatures</span>
             </div>
 

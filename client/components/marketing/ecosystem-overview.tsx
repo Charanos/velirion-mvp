@@ -93,7 +93,7 @@ export function EcosystemOverview() {
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             One Token. Five Engines. <br className="hidden sm:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-surge to-velirion-growth">
               Infinite Opportunity.
@@ -124,13 +124,13 @@ export function EcosystemOverview() {
                     <card.icon className="w-6 h-6" />
                   </div>
                   {card.highlight && (
-                    <span className="px-3 py-1 rounded-full text-xs font-bold bg-velirion-surge/20 text-velirion-surge border border-velirion-surge/30 animate-pulse">
+                    <span className="px-3 py-1 rounded-full text-xs font-semibold bg-velirion-surge/20 text-velirion-surge border border-velirion-surge/30 animate-pulse">
                       Active Now
                     </span>
                   )}
                 </div>
 
-                <h3 className="text-2xl font-bold text-white mb-1">{card.title}</h3>
+                <h3 className="text-2xl font-semibold text-white mb-1">{card.title}</h3>
                 <p className={`text-sm font-medium ${card.color} mb-4`}>{card.subtitle}</p>
                 <p className="text-white/60 mb-8 flex-grow">{card.description}</p>
 
@@ -138,7 +138,7 @@ export function EcosystemOverview() {
                   {card.stats.map((stat, i) => (
                     <div key={i}>
                       <p className="text-xs text-white/40 uppercase tracking-wider">{stat.label}</p>
-                      <p className="text-lg font-bold text-white">{stat.value}</p>
+                      <p className="text-lg font-semibold text-white">{stat.value}</p>
                     </div>
                   ))}
                 </div>

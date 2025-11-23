@@ -134,7 +134,7 @@ export function HeroSection() {
                 </div>
                 <div className="bg-black/40 rounded-full p-1.5 flex justify-between items-center w-full border border-white/10 backdrop-blur-md">
                   <span className="flex-1 text-center text-xs font-medium text-white/60 hover:text-white cursor-pointer transition-colors py-1">Invest</span>
-                  <span className="flex-1 text-center py-2 bg-velirion-surge/20 rounded-full text-xs font-bold text-velirion-surge border border-velirion-surge/30 shadow-[0_0_15px_rgba(60,213,240,0.3)]">Staking</span>
+                  <span className="flex-1 text-center py-2 bg-velirion-surge/20 rounded-full text-xs font-semibold text-velirion-surge border border-velirion-surge/30 shadow-[0_0_15px_rgba(60,213,240,0.3)]">Staking</span>
                   <span className="flex-1 text-center text-xs font-medium text-white/60 hover:text-white cursor-pointer transition-colors py-1">Vote</span>
                 </div>
               </div>
@@ -147,7 +147,7 @@ export function HeroSection() {
                 <div className="flex justify-between items-start mb-8">
                   <div>
                     <div className="text-sm font-medium text-white/60 mb-1">Current APY</div>
-                    <div className="text-3xl font-bold text-white flex items-center gap-3">
+                    <div className="text-3xl font-semibold text-white flex items-center gap-3">
                       25%
                       <span className="text-xs px-2 py-1 bg-velirion-growth/20 text-velirion-growth rounded-full border border-velirion-growth/20">+2.4%</span>
                     </div>

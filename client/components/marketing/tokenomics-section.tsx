@@ -19,7 +19,7 @@ export function TokenomicsSection() {
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Deflationary by Design. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-dawn to-velirion-surge">
               Built to Appreciate.
@@ -50,8 +50,8 @@ export function TokenomicsSection() {
               >
                 <div className="absolute inset-2 bg-velirion-void rounded-full z-10 flex flex-col items-center justify-center">
                   <span className="text-white/60 text-sm uppercase tracking-wider mb-1">Total Supply</span>
-                  <span className="text-4xl font-bold text-white font-mono">100M</span>
-                  <span className="text-velirion-surge font-bold text-lg">VLR</span>
+                  <span className="text-4xl font-semibold text-white font-mono">100M</span>
+                  <span className="text-velirion-surge font-semibold text-lg">VLR</span>
                 </div>
               </div>
             </div>
@@ -64,7 +64,7 @@ export function TokenomicsSection() {
                     <div className={`w-3 h-3 rounded-full ${item.color}`} />
                     <span className="text-white/80 text-sm font-medium">{item.label}</span>
                   </div>
-                  <span className={`font-bold ${item.text}`}>{item.value}%</span>
+                  <span className={`font-semibold ${item.text}`}>{item.value}%</span>
                 </div>
               ))}
             </div>
@@ -82,12 +82,12 @@ export function TokenomicsSection() {
                   <div className="p-3 rounded-xl bg-orange-500/20 text-orange-500">
                     <Flame className="w-6 h-6" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white">Burn Mechanism</h3>
+                  <h3 className="text-2xl font-semibold text-white">Burn Mechanism</h3>
                 </div>
 
                 <div className="space-y-6">
                   <div>
-                    <p className="text-4xl font-bold text-white mb-1">0.5%</p>
+                    <p className="text-4xl font-semibold text-white mb-1">0.5%</p>
                     <p className="text-white/60 text-sm">Burned on every transaction</p>
                   </div>
 
@@ -102,7 +102,7 @@ export function TokenomicsSection() {
                     </div>
                     <div className="flex justify-between text-sm">
                       <span className="text-white/60">2030 Target Supply</span>
-                      <span className="text-velirion-growth font-bold font-mono">&lt; 85,000,000 VLR</span>
+                      <span className="text-velirion-growth font-semibold font-mono">&lt; 85,000,000 VLR</span>
                     </div>
                   </div>
                 </div>
@@ -112,12 +112,12 @@ export function TokenomicsSection() {
             <div className="grid grid-cols-2 gap-6">
               <div className="p-6 rounded-2xl bg-white/5 border border-white/10">
                 <Lock className="w-6 h-6 text-velirion-growth mb-4" />
-                <h4 className="font-bold text-white mb-2">Liquidity Locked</h4>
+                <h4 className="font-semibold text-white mb-2">Liquidity Locked</h4>
                 <p className="text-sm text-white/60">2 years minimum lock on Uniswap & Raydium pools</p>
               </div>
               <div className="p-6 rounded-2xl bg-white/5 border border-white/10">
                 <TrendingDown className="w-6 h-6 text-velirion-surge mb-4" />
-                <h4 className="font-bold text-white mb-2">Anti-Dump</h4>
+                <h4 className="font-semibold text-white mb-2">Anti-Dump</h4>
                 <p className="text-sm text-white/60">Team tokens vested over 4 years with 2-year cliff</p>
               </div>
             </div>

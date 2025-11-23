@@ -66,7 +66,7 @@ export function RoadmapSection() {
     <section id="roadmap" className="py-32 bg-velirion-void relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Built Today. Scaling Tomorrow. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-growth to-velirion-dawn">
               Unstoppable in 2026.
@@ -115,7 +115,7 @@ export function RoadmapSection() {
                       : "bg-white/5 border-white/10 hover:bg-white/10 transition-colors"
                   }`}>
                     <div className="flex items-center gap-3 mb-4">
-                      <span className={`text-sm font-bold px-3 py-1 rounded-full ${
+                      <span className={`text-sm font-semibold px-3 py-1 rounded-full ${
                         milestone.status === "completed" ? "bg-velirion-growth/20 text-velirion-growth" :
                         milestone.status === "active" ? "bg-velirion-surge/20 text-velirion-surge" :
                         "bg-white/10 text-white/60"
@@ -123,11 +123,11 @@ export function RoadmapSection() {
                         {milestone.quarter}
                       </span>
                       {milestone.status === "active" && (
-                        <span className="text-xs font-bold text-velirion-surge animate-pulse">● In Progress</span>
+                        <span className="text-xs font-semibold text-velirion-surge animate-pulse">● In Progress</span>
                       )}
                     </div>
                     
-                    <h3 className="text-xl font-bold text-white mb-4">{milestone.title}</h3>
+                    <h3 className="text-xl font-semibold text-white mb-4">{milestone.title}</h3>
                     
                     <ul className="space-y-3">
                       {milestone.items.map((item, i) => (

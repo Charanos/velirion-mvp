@@ -28,7 +28,7 @@ const CustomTooltip = ({ active, payload, label }: any) => {
       <div className="rounded-lg bg-zinc-900/95 border border-white/20 p-3 shadow-xl backdrop-blur-lg">
         <p className="text-sm text-white/90 font-medium">{label} 2025</p>
         <p className="text-sm text-fuchsia-400">
-          Volume: <span className="font-bold">{payload[0].value.toLocaleString()} VLR</span>
+          Volume: <span className="font-semibold">{payload[0].value.toLocaleString()} VLR</span>
         </p>
       </div>
     );

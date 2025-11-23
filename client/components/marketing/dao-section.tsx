@@ -50,7 +50,7 @@ export function DAOSection() {
     <section id="dao" className="py-32 bg-velirion-void relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Community-Controlled Treasury. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-dawn to-velirion-surge">
               Decentralized Power.
@@ -79,11 +79,11 @@ export function DAOSection() {
                       : "bg-transparent border-white/5 opacity-60"
                   }`}>
                     <div className="flex items-center justify-between mb-4">
-                      <h3 className={`text-xl font-bold ${phase.status === "current" ? "text-white" : "text-white/70"}`}>
+                      <h3 className={`text-xl font-semibold ${phase.status === "current" ? "text-white" : "text-white/70"}`}>
                         {phase.title}
                       </h3>
                       {phase.status === "current" && (
-                        <span className="px-3 py-1 rounded-full text-xs font-bold bg-velirion-surge/20 text-velirion-surge border border-velirion-surge/30">
+                        <span className="px-3 py-1 rounded-full text-xs font-semibold bg-velirion-surge/20 text-velirion-surge border border-velirion-surge/30">
                           Active
                         </span>
                       )}
@@ -110,7 +110,7 @@ export function DAOSection() {
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-2">
                   <Vote className="w-5 h-5 text-velirion-dawn" />
-                  <h3 className="text-lg font-bold text-white">Governance Feed</h3>
+                  <h3 className="text-lg font-semibold text-white">Governance Feed</h3>
                 </div>
                 <Button variant="ghost" size="sm" className="text-velirion-dawn hover:text-velirion-dawn/80">
                   View All
@@ -123,7 +123,7 @@ export function DAOSection() {
                     <div className="flex justify-between items-start mb-3">
                       <div>
                         <span className="text-xs text-white/40 mb-1 block">Proposal #{prop.id}</span>
-                        <h4 className="font-bold text-white text-sm">{prop.title}</h4>
+                        <h4 className="font-semibold text-white text-sm">{prop.title}</h4>
                       </div>
                       <span className={`text-xs px-2 py-1 rounded-full border ${
                         prop.status === "Active" 
@@ -159,13 +159,13 @@ export function DAOSection() {
             <div className="p-6 rounded-3xl bg-velirion-dawn/5 border border-velirion-dawn/20">
               <div className="flex items-center gap-3 mb-4">
                 <Shield className="w-5 h-5 text-velirion-dawn" />
-                <h3 className="text-lg font-bold text-white">Treasury Security</h3>
+                <h3 className="text-lg font-semibold text-white">Treasury Security</h3>
               </div>
               
               <div className="space-y-4">
                 <div className="flex justify-between items-center p-3 rounded-xl bg-black/20">
                   <span className="text-sm text-white/60">Holdings</span>
-                  <span className="text-white font-bold font-mono">$2,340,128</span>
+                  <span className="text-white font-semibold font-mono">$2,340,128</span>
                 </div>
                 
                 <div className="space-y-2">

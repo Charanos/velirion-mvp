@@ -40,7 +40,7 @@ export function CommunitySection() {
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Join Africa's Fastest-Growing <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-dawn to-velirion-surge">
               Web3 Community.
@@ -56,7 +56,7 @@ export function CommunitySection() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-24">
           {stats.map((stat, index) => (
             <div key={index} className="p-6 rounded-2xl bg-white/5 border border-white/10 text-center">
-              <p className="text-3xl font-bold text-white mb-1">{stat.value}</p>
+              <p className="text-3xl font-semibold text-white mb-1">{stat.value}</p>
               <p className="text-sm text-white/60 uppercase tracking-wider">{stat.label}</p>
             </div>
           ))}
@@ -79,11 +79,11 @@ export function CommunitySection() {
               </div>
               
               <div className="flex items-center gap-4 pt-6 border-t border-white/10">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-velirion-dawn to-velirion-surge flex items-center justify-center text-white font-bold text-sm">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-velirion-dawn to-velirion-surge flex items-center justify-center text-white font-semibold text-sm">
                   {item.author[1].toUpperCase()}
                 </div>
                 <div>
-                  <p className="font-bold text-white text-sm">{item.author}</p>
+                  <p className="font-semibold text-white text-sm">{item.author}</p>
                   <p className="text-xs text-white/50">{item.followers}</p>
                 </div>
               </div>

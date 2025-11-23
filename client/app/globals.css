@@ -53,10 +53,10 @@
 
 :root {
   /* Velirion Brand Colors */
-  --velirion-dawn: oklch(0.70 0.24 280);      /* Royal Purple - Trust + Innovation */
-  --velirion-surge: oklch(0.75 0.22 200);     /* Electric Cyan - Energy + Movement */
-  --velirion-growth: oklch(0.78 0.18 140);    /* Emerald Pulse - Prosperity + Organic Growth */
-  --velirion-void: oklch(0.12 0.02 280);      /* Deep Space - Premium + Sophistication */
+  --velirion-dawn: oklch(0.70 0.20 45);       /* Blaze Orange - Energy + Warmth */
+  --velirion-surge: oklch(0.75 0.22 200);     /* Electric Cyan - Tech + Clarity */
+  --velirion-growth: oklch(0.78 0.18 140);    /* Emerald Pulse - Prosperity */
+  --velirion-void: oklch(0.12 0.02 45);       /* Deep Magma - Premium Dark */
   
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -64,13 +64,13 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.70 0.24 280);  /* Use Velirion Dawn */
+  --primary: oklch(0.70 0.20 45);   /* Use Velirion Dawn (Orange) */
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.75 0.22 200);  /* Use Velirion Surge */
+  --accent: oklch(0.75 0.22 200);   /* Use Velirion Surge (Cyan) */
   --accent-foreground: oklch(0.985 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(1 0 0);
@@ -121,25 +121,25 @@
 
 .dark {
   /* Velirion Brand Colors */
-  --velirion-dawn: oklch(0.70 0.24 280);      /* Royal Purple - Trust + Innovation */
-  --velirion-surge: oklch(0.75 0.22 200);     /* Electric Cyan - Energy + Movement */
-  --velirion-growth: oklch(0.78 0.18 140);    /* Emerald Pulse - Prosperity + Organic Growth */
-  --velirion-void: oklch(0.12 0.02 280);      /* Deep Space - Premium + Sophistication */
+  --velirion-dawn: oklch(0.70 0.20 45);       /* Blaze Orange */
+  --velirion-surge: oklch(0.75 0.22 200);     /* Electric Cyan */
+  --velirion-growth: oklch(0.78 0.18 140);    /* Emerald Pulse */
+  --velirion-void: oklch(0.12 0.02 45);       /* Deep Magma */
   
-  --background: oklch(0.12 0.02 280);         /* Use Velirion Void */
+  --background: oklch(0.12 0.02 45);          /* Use Velirion Void */
   --foreground: oklch(0.985 0 0);
-  --card: oklch(0.15 0.02 280);               /* Slightly lighter than void */
+  --card: oklch(0.15 0.02 45);                /* Slightly lighter than void */
   --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.18 0.02 280);
+  --popover: oklch(0.18 0.02 45);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.70 0.24 280);            /* Use Velirion Dawn */
-  --primary-foreground: oklch(0.12 0.02 280);
+  --primary: oklch(0.70 0.20 45);             /* Use Velirion Dawn */
+  --primary-foreground: oklch(0.12 0.02 45);
   --secondary: oklch(0.78 0.18 140);          /* Use Velirion Growth */
-  --secondary-foreground: oklch(0.12 0.02 280);
-  --muted: oklch(0.20 0.02 280);
+  --secondary-foreground: oklch(0.12 0.02 45);
+  --muted: oklch(0.20 0.02 45);
   --muted-foreground: oklch(0.708 0 0);
   --accent: oklch(0.75 0.22 200);             /* Use Velirion Surge */
-  --accent-foreground: oklch(0.12 0.02 280);
+  --accent-foreground: oklch(0.12 0.02 45);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.985 0 0);
   --border: oklch(0.275 0 0);
@@ -258,25 +258,25 @@
   }
 
   .glass-card-purple {
-    @apply backdrop-blur-xl bg-purple-500/10 border border-purple-400/20;
-    @apply shadow-xl shadow-purple-900/30;
+    @apply backdrop-blur-xl bg-orange-500/10 border border-orange-400/20;
+    @apply shadow-xl shadow-orange-900/30;
   }
 
   .glass-card-indigo {
-    @apply backdrop-blur-xl bg-indigo-500/10 border border-indigo-400/20;
-    @apply shadow-xl shadow-indigo-900/30;
+    @apply backdrop-blur-xl bg-cyan-500/10 border border-cyan-400/20;
+    @apply shadow-xl shadow-cyan-900/30;
   }
 
   .glass-card-fuchsia {
-    @apply backdrop-blur-xl bg-fuchsia-500/10 border border-fuchsia-400/20;
-    @apply shadow-xl shadow-fuchsia-900/30;
+    @apply backdrop-blur-xl bg-amber-500/10 border border-amber-400/20;
+    @apply shadow-xl shadow-amber-900/30;
   }
 
   /* Interactive states */
   .glass-hover {
     @apply transition-all duration-300;
     @apply hover:bg-white/10 hover:border-white/20;
-    @apply hover:shadow-2xl hover:shadow-purple-500/20;
+    @apply hover:shadow-2xl hover:shadow-orange-500/20;
   }
 
   /* Button glass styles */
@@ -287,8 +287,8 @@
   }
 
   .btn-glass-primary {
-    @apply backdrop-blur-md bg-purple-500/20 border border-purple-400/30;
-    @apply hover:bg-purple-500/30 transition-all duration-200;
+    @apply backdrop-blur-md bg-orange-500/20 border border-orange-400/30;
+    @apply hover:bg-orange-500/30 transition-all duration-200;
     @apply cursor-pointer;
   }
 }
@@ -324,9 +324,9 @@
   font-family: var(--font-montserrat) !important;
   background: linear-gradient(
     to right,
-    rgb(168 85 247),
-    rgb(139 92 246),
-    rgb(99 102 241)
+    rgb(249 115 22),
+    rgb(234 88 12),
+    rgb(194 65 12)
   ) !important;
   backdrop-filter: blur(16px) !important;
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05) !important;
@@ -343,9 +343,9 @@
 .wallet-adapter-button:not([disabled]):hover {
   background: linear-gradient(
     to right,
-    rgb(168 85 247),
-    rgb(139 92 246),
-    rgb(99 102 241)
+    rgb(249 115 22),
+    rgb(234 88 12),
+    rgb(194 65 12)
   ) !important;
   box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
 }
@@ -353,9 +353,9 @@
 .wallet-adapter-button-trigger {
   background: linear-gradient(
     to right,
-    rgb(168 85 247),
-    rgb(139 92 246),
-    rgb(99 102 241)
+    rgb(249 115 22),
+    rgb(234 88 12),
+    rgb(194 65 12)
   ) !important;
 }
 

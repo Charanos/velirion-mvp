@@ -22,7 +22,7 @@ export function PresaleSection() {
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             10 Phases. Zero Manipulation. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-surge to-velirion-growth">
               Maximum Transparency.
@@ -61,11 +61,11 @@ export function PresaleSection() {
                   
                   <div className="flex-grow">
                     <div className="flex items-center justify-between">
-                      <p className={`font-bold ${phase.status === "active" ? "text-white" : "text-white/70"}`}>
+                      <p className={`font-semibold ${phase.status === "active" ? "text-white" : "text-white/70"}`}>
                         Phase {phase.number}
                       </p>
                       <span className={`text-sm ${
-                        phase.status === "active" ? "text-velirion-surge font-bold" : "text-white/40"
+                        phase.status === "active" ? "text-velirion-surge font-semibold" : "text-white/40"
                       }`}>
                         ${phase.price}
                       </span>
@@ -92,7 +92,7 @@ export function PresaleSection() {
               <div className="flex items-start gap-3">
                 <AlertCircle className="w-6 h-6 text-velirion-dawn shrink-0 mt-1" />
                 <div>
-                  <h4 className="font-bold text-white mb-1">Fair Vesting Schedule</h4>
+                  <h4 className="font-semibold text-white mb-1">Fair Vesting Schedule</h4>
                   <p className="text-sm text-white/70">
                     20% unlock at TGE, then linear vesting over 6 months. 
                     Prevents dumps and protects long-term value.
@@ -113,7 +113,7 @@ export function PresaleSection() {
               </div>
 
               <div className="mb-8">
-                <h3 className="text-2xl font-bold text-white mb-2">Phase 3: Community Expansion</h3>
+                <h3 className="text-2xl font-semibold text-white mb-2">Phase 3: Community Expansion</h3>
                 <p className="text-velirion-surge text-lg font-medium">$0.08 per VLR Token</p>
               </div>
 
@@ -121,7 +121,7 @@ export function PresaleSection() {
                 <div>
                   <div className="flex justify-between text-sm mb-2">
                     <span className="text-white/70">Progress</span>
-                    <span className="text-white font-bold">84.7%</span>
+                    <span className="text-white font-semibold">84.7%</span>
                   </div>
                   <Progress value={84.7} className="h-4 bg-white/10" indicatorClassName="bg-gradient-to-r from-velirion-surge to-velirion-growth" />
                   <div className="flex justify-between text-xs mt-2 text-white/40">
@@ -133,15 +133,15 @@ export function PresaleSection() {
                 <div className="grid grid-cols-3 gap-4 text-center p-4 rounded-xl bg-white/5">
                   <div>
                     <p className="text-xs text-white/40 mb-1">Current Price</p>
-                    <p className="text-lg font-bold text-white">$0.08</p>
+                    <p className="text-lg font-semibold text-white">$0.08</p>
                   </div>
                   <div className="border-x border-white/10">
                     <p className="text-xs text-white/40 mb-1">Next Price</p>
-                    <p className="text-lg font-bold text-velirion-growth">$0.09</p>
+                    <p className="text-lg font-semibold text-velirion-growth">$0.09</p>
                   </div>
                   <div>
                     <p className="text-xs text-white/40 mb-1">Increase</p>
-                    <p className="text-lg font-bold text-velirion-growth">+12.5%</p>
+                    <p className="text-lg font-semibold text-velirion-growth">+12.5%</p>
                   </div>
                 </div>
               </div>
@@ -159,7 +159,7 @@ export function PresaleSection() {
                   </Button>
                 </div>
 
-                <Button size="lg" className="w-full bg-velirion-surge hover:bg-velirion-surge/90 text-velirion-void font-bold h-14 text-lg">
+                <Button size="lg" className="w-full bg-velirion-surge hover:bg-velirion-surge/90 text-velirion-void font-semibold h-14 text-lg">
                   Buy Tokens Now
                   <ChevronRight className="ml-2 w-5 h-5" />
                 </Button>

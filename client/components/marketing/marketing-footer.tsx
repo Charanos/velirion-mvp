@@ -47,7 +47,7 @@ export function MarketingFooter() {
                 height={40}
                 className="w-10 h-10"
               />
-              <span className="font-display font-bold text-xl text-white">
+              <span className="font-display font-semibold text-xl text-white">
                 Velirion
               </span>
             </Link>

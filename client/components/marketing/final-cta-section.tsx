@@ -19,13 +19,13 @@ export function FinalCTASection() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-velirion-surge/10 border border-velirion-surge/20 text-velirion-surge font-bold text-sm mb-8"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-velirion-surge/10 border border-velirion-surge/20 text-velirion-surge font-semibold text-sm mb-8"
           >
             <Clock className="w-4 h-4 animate-pulse" />
             <span>Phase 3 Pricing Ends in 72 Hours</span>
           </motion.div>
 
-          <h2 className="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-white mb-8 leading-tight">
+          <h2 className="font-display font-semibold text-5xl sm:text-6xl lg:text-7xl text-white mb-8 leading-tight">
             The Best Time Was Phase 1. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-surge via-velirion-growth to-velirion-dawn">
               The Next Best Time Is Now.
@@ -41,7 +41,7 @@ export function FinalCTASection() {
             <Link href="/join" className="w-full sm:w-auto">
               <Button 
                 size="lg" 
-                className="w-full sm:w-auto bg-gradient-to-r from-velirion-dawn to-velirion-surge hover:from-velirion-dawn/90 hover:to-velirion-surge/90 text-white font-bold px-10 py-6 text-xl rounded-2xl shadow-2xl shadow-velirion-dawn/30 hover:shadow-velirion-dawn/50 transition-all duration-300 group border-0"
+                className="w-full sm:w-auto bg-gradient-to-r from-velirion-dawn to-velirion-surge hover:from-velirion-dawn/90 hover:to-velirion-surge/90 text-white font-semibold px-10 py-6 text-xl rounded-2xl shadow-2xl shadow-velirion-dawn/30 hover:shadow-velirion-dawn/50 transition-all duration-300 group border-0"
               >
                 Access Ecosystem
                 <ArrowRight className="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" />

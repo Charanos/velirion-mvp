@@ -42,7 +42,7 @@ export function TokenDeepDive() {
     <section id="token" className="py-32 bg-velirion-void relative">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center mb-20">
-          <h2 className="font-display font-bold text-4xl sm:text-5xl text-white mb-6">
+          <h2 className="font-display font-semibold text-4xl sm:text-5xl text-white mb-6">
             Built to Last. Built to Earn. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-velirion-dawn to-velirion-surge">
               Built to Scale.
@@ -58,24 +58,24 @@ export function TokenDeepDive() {
             <div className="relative p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl">
               <div className="flex items-center justify-center mb-8">
                 <div className="w-32 h-32 rounded-full bg-gradient-to-br from-velirion-dawn to-velirion-surge animate-pulse flex items-center justify-center shadow-2xl shadow-velirion-dawn/50">
-                  <span className="font-display font-bold text-4xl text-white">VLR</span>
+                  <span className="font-display font-semibold text-4xl text-white">VLR</span>
                 </div>
               </div>
 
               <div className="space-y-6 text-center">
                 <div>
                   <p className="text-sm text-white/60 uppercase tracking-wider mb-1">Total Supply</p>
-                  <p className="text-3xl font-bold text-white font-mono">100,000,000</p>
+                  <p className="text-3xl font-semibold text-white font-mono">100,000,000</p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-4 pt-6 border-t border-white/10">
                   <div>
                     <p className="text-xs text-white/50 mb-1">Current Price</p>
-                    <p className="text-xl font-bold text-white">$0.08</p>
+                    <p className="text-xl font-semibold text-white">$0.08</p>
                   </div>
                   <div>
                     <p className="text-xs text-white/50 mb-1">Projected Cap</p>
-                    <p className="text-xl font-bold text-white">$8M</p>
+                    <p className="text-xl font-semibold text-white">$8M</p>
                   </div>
                 </div>
 
@@ -96,7 +96,7 @@ export function TokenDeepDive() {
           <div className="lg:col-span-7 space-y-12">
             {/* Utility Matrix */}
             <div className="space-y-8">
-              <h3 className="text-2xl font-bold text-white mb-8 flex items-center">
+              <h3 className="text-2xl font-semibold text-white mb-8 flex items-center">
                 <span className="w-8 h-1 bg-velirion-surge rounded-full mr-4" />
                 Utility Framework
               </h3>
@@ -116,7 +116,7 @@ export function TokenDeepDive() {
                         <feature.icon className="w-6 h-6" />
                       </div>
                       <div>
-                        <h4 className="text-lg font-bold text-white mb-2">{feature.title}</h4>
+                        <h4 className="text-lg font-semibold text-white mb-2">{feature.title}</h4>
                         <p className="text-white/70 leading-relaxed text-sm">{feature.description}</p>
                       </div>
                     </div>
@@ -127,7 +127,7 @@ export function TokenDeepDive() {
 
             {/* Network Infrastructure */}
             <div className="pt-12 border-t border-white/10">
-               <h3 className="text-2xl font-bold text-white mb-8 flex items-center">
+               <h3 className="text-2xl font-semibold text-white mb-8 flex items-center">
                 <span className="w-8 h-1 bg-velirion-growth rounded-full mr-4" />
                 Network Infrastructure
               </h3>
@@ -136,9 +136,9 @@ export function TokenDeepDive() {
                 {/* Ethereum Card */}
                 <div className="p-6 rounded-2xl bg-gradient-to-br from-[#627EEA]/20 to-transparent border border-[#627EEA]/30">
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-8 h-8 rounded-full bg-[#627EEA] flex items-center justify-center text-white font-bold">E</div>
-                    <h4 className="font-bold text-white">Ethereum</h4>
-                    <span className="ml-auto text-xs font-bold px-2 py-1 rounded bg-[#627EEA]/20 text-[#627EEA]">Primary</span>
+                    <div className="w-8 h-8 rounded-full bg-[#627EEA] flex items-center justify-center text-white font-semibold">E</div>
+                    <h4 className="font-semibold text-white">Ethereum</h4>
+                    <span className="ml-auto text-xs font-semibold px-2 py-1 rounded bg-[#627EEA]/20 text-[#627EEA]">Primary</span>
                   </div>
                   <ul className="space-y-3 text-sm text-white/70">
                     <li className="flex items-center gap-2">
@@ -159,9 +159,9 @@ export function TokenDeepDive() {
                 {/* Solana Card */}
                 <div className="p-6 rounded-2xl bg-gradient-to-br from-[#14F195]/20 to-transparent border border-[#14F195]/30 opacity-80">
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-8 h-8 rounded-full bg-[#14F195] flex items-center justify-center text-black font-bold">S</div>
-                    <h4 className="font-bold text-white">Solana</h4>
-                    <span className="ml-auto text-xs font-bold px-2 py-1 rounded bg-[#14F195]/20 text-[#14F195]">Q2 2025</span>
+                    <div className="w-8 h-8 rounded-full bg-[#14F195] flex items-center justify-center text-black font-semibold">S</div>
+                    <h4 className="font-semibold text-white">Solana</h4>
+                    <span className="ml-auto text-xs font-semibold px-2 py-1 rounded bg-[#14F195]/20 text-[#14F195]">Q2 2025</span>
                   </div>
                   <ul className="space-y-3 text-sm text-white/70">
                     <li className="flex items-center gap-2">

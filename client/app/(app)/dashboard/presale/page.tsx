@@ -1,2 +1,5 @@
-import Page from "../../presale/page";
-export default Page;
+import { PlaceholderPage } from "@/components/dashboard/placeholder-page";
+
+export default function PresalePage() {
+  return <PlaceholderPage title="Presale Access" description="Participate in the active presale rounds." />;
+}
